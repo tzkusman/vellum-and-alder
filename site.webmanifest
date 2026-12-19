@@ -1,0 +1,22 @@
+{
+  "name": "Vellum and Alder",
+  "short_name": "Vellum & Alder",
+  "description": "Academic editing and research publication studio offering manuscript editing, journal strategy, and peer-review support.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EFE9DB",
+  "theme_color": "#20291F",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
