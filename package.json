@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "node server.js",
-    "build": "echo \"Static site ready\"",
+    "build": "node build.mjs",
     "start": "node server.js",
-    "lint": "node --check server.js"
+    "lint": "node --check server.js && node --check build.mjs"
   },
   "dependencies": {
     "express": "^4.21.2"
